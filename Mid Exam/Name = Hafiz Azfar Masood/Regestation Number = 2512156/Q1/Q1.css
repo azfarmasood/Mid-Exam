@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background-color: darkslategrey;
+}
+
+.profile-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 500px;
+    border-radius: 5%;
+    background-color: brown;
+    box-shadow: 20px 29px 30px -5px black;
+}
+
+
+.profile-image {
+    width: 180px;
+    height: 180px;
+    background-color: black;
+    border-radius: 50%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHxzM_e4qVtnPZttfPhbjcPssC78WndotRPg&s);
+    background-position: right;
+    background-repeat: no-repeat;
+    object-fit: contain;
+    /* overflow: hidden; */
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: white;
+    text-decoration: underline;
+    margin-bottom: 20px;
+}
+
+p {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.list-data {
+    display: flex;
+    width: 70%;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.list-nav {
+    margin: 10px;
+}
+
+.list-nav:hover {
+    color: orange;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+#social-icons-hover:hover {
+    color: orange;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
